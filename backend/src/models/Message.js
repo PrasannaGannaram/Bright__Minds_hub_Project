@@ -1,0 +1,15 @@
+import { DataTypes } from 'sequelize';
+import { sequelize } from '../../config/db.js';
+import User from './User.js';
+
+const Message = sequelize.define('Message', {
+  id: { type: DataTypes.INTEGER, autoIncrement: true, primaryKey: true },
+  senderId: { type: DataTypes.INTEGER, allowNull: false },
+  receiverId: { type: DataTypes.INTEGER, allowNull: false },
+  content: { type: DataTypes.TEXT, allowNull: false },
+}, { timestamps: true });
+
+Message.belongsTo(User, { as: 'sender', foreignKey: 'senderId' });
+Message.belongsTo(User, { as: 'receiver', foreignKey: 'receiverId' });
+
+export default Message;

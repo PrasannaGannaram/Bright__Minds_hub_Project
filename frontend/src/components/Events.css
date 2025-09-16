@@ -1,0 +1,30 @@
+.event-meta {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  margin: 8px 0 4px 0;
+  align-items: center;
+}
+
+.event-date {
+  color: #1976d2;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.event-location {
+  color: #388e3c;
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.event-meta svg {
+  vertical-align: middle;
+  font-size: 1.1em;
+}
